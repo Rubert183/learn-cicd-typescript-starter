@@ -45,3 +45,6 @@ jobs:
 
       - name: Style checking
         run: npm run format:check
+
+      - name: Liner
+        run: npm run lint
