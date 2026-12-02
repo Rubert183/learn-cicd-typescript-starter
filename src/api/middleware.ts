@@ -4,6 +4,7 @@ import { getUser } from "../db/queries/users.js";
 import { User } from "../db/schema.js";
 import { getAPIKey } from "./auth.js";
 
+// random comment
 export function middlewareAuth(
   handler: (req: Request, res: Response, user: User) => void,
 ) {
